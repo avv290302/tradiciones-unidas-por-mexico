@@ -1,0 +1,246 @@
+.seccion {
+  margin-top: 36px;
+}
+
+.cabecera {
+  margin-bottom: 22px;
+}
+
+.cabecera > p {
+  margin: 0 0 12px;
+  color: #e2bf60;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.cabecera h2 {
+  margin: 0;
+  color: #f4ebba;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 3vw, 32px);
+  font-weight: 400;
+}
+
+.columnas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.tarjeta {
+  min-width: 0;
+  padding: 26px;
+  border: 1px solid #393421;
+  border-radius: 16px;
+  background: #15140f;
+}
+
+.tarjeta h3 {
+  margin: 0 0 14px;
+  color: #f4ebba;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.descripcion {
+  margin: 0 0 18px;
+  color: #c9c3aa;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.campo {
+  display: grid;
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.campo label {
+  color: #f4ebba;
+  font-size: 13px;
+}
+
+.campo input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 12px 14px;
+  border: 1px solid #655932;
+  border-radius: 8px;
+  background: #0b0b09;
+  color: #f4ebba;
+  font: inherit;
+}
+
+.campo small {
+  color: #c9c3aa;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.boton,
+.botonSecundario,
+.botonPeligro {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 18px;
+  border: 1px solid #e2bf60;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.boton {
+  background: #e2bf60;
+  color: #0b0b09;
+}
+
+.botonSecundario {
+  background: transparent;
+  color: #e2bf60;
+}
+
+.peligro {
+  border-color: #75473e;
+}
+
+.botonPeligro {
+  border-color: #aa5147;
+  background: #6e2822;
+  color: #fff0ed;
+}
+
+.boton:hover:not(:disabled) {
+  background: #f4ebba;
+}
+
+.botonPeligro:hover:not(:disabled) {
+  background: #8b332b;
+}
+
+.botonSecundario:hover:not(:disabled) {
+  background: #e2bf6010;
+}
+
+.seccion button:disabled,
+.seccion input:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.seccion button:focus-visible,
+.seccion input:focus-visible,
+.seccion a:focus-visible {
+  outline: 3px solid #e2bf60;
+  outline-offset: 4px;
+}
+
+.error,
+.exito {
+  padding: 14px;
+  margin: 16px 0;
+  border: 1px solid;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.error {
+  border-color: #87514a;
+  background: #361b17;
+  color: #ffe1dc;
+}
+
+.exito {
+  border-color: #466c48;
+  background: #19341f;
+  color: #c7e8c7;
+}
+
+.enlace {
+  color: #e2bf60;
+}
+
+.dialogo {
+  box-sizing: border-box;
+  width: min(560px, calc(100% - 32px));
+  max-height: calc(100dvh - 48px);
+  padding: 28px;
+  overflow-y: auto;
+  border: 1px solid #87514a;
+  border-radius: 16px;
+  background: #15140f;
+  color: #f4ebba;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dialogo::backdrop {
+  background: rgb(0 0 0 / 78%);
+}
+
+.dialogo h2 {
+  margin: 0 0 18px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.etiquetaPeligro {
+  margin: 0 0 14px;
+  color: #f0afa4;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.confirmacion {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #c9c3aa;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.confirmacion input {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  accent-color: #e2bf60;
+}
+
+.acciones {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+@media (max-width: 760px) {
+  .columnas {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .dialogo,
+  .tarjeta {
+    padding: 20px;
+  }
+
+  .acciones button {
+    width: 100%;
+  }
+}

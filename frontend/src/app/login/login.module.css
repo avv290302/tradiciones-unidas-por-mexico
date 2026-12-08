@@ -1,0 +1,390 @@
+.pagina {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background:
+    radial-gradient(circle at top left, #dce9df, transparent 55%),
+    #f7f5ef;
+  color: #20382c;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tarjeta {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 460px;
+  padding: 40px 32px;
+  background: #fff;
+  border: 1px solid #e1e5de;
+  border-top: 5px solid #235c42;
+  border-radius: 20px;
+  box-shadow: 0 18px 60px rgb(25 55 35 / 10%);
+}
+
+.marca {
+  margin: 0 0 24px;
+  color: #286246;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 1.5px;
+}
+
+.titulo {
+  margin: 0 0 12px;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.descripcion {
+  margin: 0 0 28px;
+  color: #606b63;
+  line-height: 1.6;
+}
+
+.formulario {
+  display: grid;
+  gap: 20px;
+}
+
+.campo {
+  display: grid;
+  gap: 8px;
+}
+
+.campo label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.campo input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #b8c4bc;
+  border-radius: 10px;
+  background: #fff;
+  color: #20382c;
+  font: inherit;
+}
+
+.campo input:focus-visible {
+  outline: 3px solid #9dc9ad;
+  outline-offset: 2px;
+  border-color: #235c42;
+}
+
+.boton {
+  padding: 15px;
+  border: 0;
+  border-radius: 10px;
+  background: #235c42;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.boton:hover:not(:disabled) {
+  background: #194831;
+}
+
+.boton:focus-visible {
+  outline: 3px solid #93bda3;
+  outline-offset: 3px;
+}
+
+.boton:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.error,
+.exito {
+  margin: 0;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.error {
+  background: #fff0f0;
+  color: #942b2b;
+}
+
+.exito {
+  background: #eaf5ed;
+  color: #225b37;
+}
+
+.pie {
+  margin: 28px 0 0;
+  text-align: center;
+  color: #68736c;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .tarjeta {
+    padding: 30px 22px;
+  }
+
+  .titulo {
+    font-size: 26px;
+  }
+}
+/* Identidad visual: negro, dorado y crema */
+
+.pagina {
+  background:
+    radial-gradient(circle at top left, #262113, transparent 60%),
+    #0b0b09;
+  color: #f4ebba;
+}
+
+.tarjeta {
+  background: #15140f;
+  border-color: #393421;
+  border-top-color: #e2bf60;
+  box-shadow: 0 20px 70px rgb(0 0 0 / 30%);
+}
+
+.marca {
+  color: #e2bf60;
+}
+
+.titulo {
+  color: #f4ebba;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.descripcion,
+.pie {
+  color: #c9c3aa;
+}
+
+.campo input {
+  background: #0b0b09;
+  border-color: #72613a;
+  color: #f4ebba;
+  color-scheme: dark;
+}
+
+.campo input::placeholder {
+  color: #a9a38e;
+}
+
+.campo input:focus-visible {
+  outline-color: #e2bf60;
+  border-color: #e2bf60;
+}
+
+.boton {
+  background: #e2bf60;
+  color: #17130a;
+}
+
+.boton:hover:not(:disabled) {
+  background: #f4d47d;
+}
+
+.boton:focus-visible {
+  outline-color: #f4ebba;
+}
+
+.registro {
+  margin: 26px 0 0;
+  padding-top: 22px;
+  border-top: 1px solid #393421;
+  text-align: center;
+  color: #c9c3aa;
+  line-height: 1.7;
+}
+
+.registro strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #e2bf60;
+}
+.volver {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #e2bf60;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.volver:hover {
+  color: #f4ebba;
+  text-decoration: underline;
+}
+
+.volver:focus-visible {
+  outline: 2px solid #e2bf60;
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+.advertencia {
+  margin: 0 0 24px;
+  padding: 14px;
+  border: 1px solid #78632f;
+  border-radius: 8px;
+  background: #272113;
+  color: #f4ebba;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.opcionPrivacidad {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.opcionPrivacidad input {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  margin-top: 4px;
+  accent-color: #e2bf60;
+}
+
+.opcionPrivacidad label {
+  color: #c9c3aa;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.opcionPrivacidad a,
+.registro a {
+  color: #e2bf60;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.opcionPrivacidad a:hover,
+.registro a:hover {
+  color: #f4ebba;
+}
+
+.opcionPrivacidad input:focus-visible,
+.opcionPrivacidad a:focus-visible,
+.registro a:focus-visible {
+  outline: 2px solid #e2bf60;
+  outline-offset: 4px;
+}
+
+.enlaceBoton {
+  display: block;
+  padding: 15px;
+  border-radius: 10px;
+  background: #e2bf60;
+  color: #17130a;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.enlaceBoton:hover {
+  background: #f4d47d;
+}
+
+.enlaceBoton:focus-visible {
+  outline: 3px solid #f4ebba;
+  outline-offset: 4px;
+}
+
+.avisoTexto {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 28px;
+  color: #c9c3aa;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.avisoTexto h2 {
+  margin: 12px 0 0;
+  color: #e2bf60;
+  font-size: 19px;
+}
+
+.avisoTexto p {
+  margin: 0;
+}
+.editor {
+  max-width: 800px;
+}
+
+.camposEditor {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.campo textarea,
+.campo select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #72613a;
+  border-radius: 10px;
+  background: #0b0b09;
+  color: #f4ebba;
+  font: inherit;
+  line-height: 1.6;
+  color-scheme: dark;
+}
+
+.campo textarea {
+  resize: vertical;
+}
+
+.campo textarea:focus-visible,
+.campo select:focus-visible {
+  outline: 3px solid #e2bf60;
+  outline-offset: 2px;
+}
+
+.camposEditor:disabled {
+  opacity: 0.7;
+}
+
+.campo small {
+  color: #c9c3aa;
+  line-height: 1.6;
+}
+.campo select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 14px 16px;
+  border: 1px solid #827347;
+  border-radius: 10px;
+  background: #0b0b09;
+  color: #f4ebba;
+  font: inherit;
+  line-height: 1.5;
+  color-scheme: dark;
+}
+
+.campo select:focus-visible {
+  outline: 2px solid #e2bf60;
+  outline-offset: 3px;
+}
+
+.campo select:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.campo select option {
+  background: #15140f;
+  color: #f4ebba;
+}

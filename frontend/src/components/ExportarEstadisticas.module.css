@@ -1,0 +1,110 @@
+.exportacion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 24px 0;
+  padding: 24px;
+  border: 1px solid #665529;
+  border-radius: 14px;
+  background: #15140f;
+  color: #f4ebba;
+}
+
+.exportacion > div:first-child {
+  flex: 1 1 280px;
+}
+
+.exportacion h2 {
+  margin: 0 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.exportacion p {
+  margin: 0;
+  color: #c9c3aa;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.botonPrincipal,
+.botonSecundario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 18px;
+  border: 1px solid #e2bf60;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.botonPrincipal {
+  background: #e2bf60;
+  color: #0b0b09;
+}
+
+.botonSecundario {
+  background: transparent;
+  color: #e2bf60;
+}
+
+.botonPrincipal:hover:not(:disabled) {
+  background: #f4ebba;
+}
+
+.botonSecundario:hover:not(:disabled) {
+  background: #e2bf6012;
+}
+
+.botones button:focus-visible {
+  outline: 3px solid #f4ebba;
+  outline-offset: 4px;
+}
+
+.botones button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.exportacion .mensaje,
+.exportacion .error {
+  flex-basis: 100%;
+  padding-top: 12px;
+  border-top: 1px solid #393421;
+}
+
+.exportacion .mensaje {
+  color: #b8dfb9;
+}
+
+.exportacion .error {
+  color: #ffc4bb;
+}
+
+@media (max-width: 560px) {
+  .exportacion {
+    padding: 20px;
+  }
+
+  .botones {
+    width: 100%;
+  }
+
+  .botones button {
+    flex: 1 1 160px;
+  }
+}

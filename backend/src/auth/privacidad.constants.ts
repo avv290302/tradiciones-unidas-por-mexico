@@ -1,0 +1,1 @@
+export const VERSION_AVISO_PRIVACIDAD = '2026-12-06.v2';

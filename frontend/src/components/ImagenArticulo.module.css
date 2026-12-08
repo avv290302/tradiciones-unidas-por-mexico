@@ -1,0 +1,44 @@
+.tarjeta,
+.lectura {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #393421;
+  border-radius: 12px;
+  background: #15140f;
+}
+
+.tarjeta {
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1rem;
+}
+
+.lectura {
+  margin: 1.5rem 0 2rem;
+}
+
+.imagen {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tarjeta .imagen {
+  height: 100%;
+  object-fit: cover;
+}
+
+.lectura .imagen {
+  max-height: 650px;
+  object-fit: contain;
+}
+
+.noDisponible {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 150px;
+  padding: 1rem;
+  box-sizing: border-box;
+  color: #c9c3aa;
+  text-align: center;
+}

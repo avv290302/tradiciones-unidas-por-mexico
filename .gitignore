@@ -1,0 +1,24 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Compilaciones
+dist/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Cliente generado de Prisma
+/backend/src/generated/prisma/
+
+# Registros
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

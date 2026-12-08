@@ -1,0 +1,69 @@
+.formulario {
+  display: grid;
+  gap: 0.8rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.formulario legend {
+  margin-bottom: 1.25rem;
+  color: #e2bf60;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.formulario label {
+  margin-top: 0.5rem;
+  font-weight: 700;
+}
+
+.formulario input,
+.formulario textarea,
+.formulario select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 0.9rem;
+  border: 1px solid #665934;
+  border-radius: 10px;
+  background: #0b0b09;
+  color: #f4ebba;
+  font: inherit;
+  line-height: 1.5;
+}
+
+.formulario textarea {
+  resize: vertical;
+}
+
+.formulario input:focus-visible,
+.formulario textarea:focus-visible,
+.formulario select:focus-visible {
+  outline: 3px solid #e2bf60;
+  outline-offset: 3px;
+}
+
+.formulario small {
+  color: #c9c3aa;
+}
+
+.formulario:disabled {
+  opacity: 0.7;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tituloArticulo {
+  margin: 0;
+  color: #f4ebba;
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  overflow-wrap: anywhere;
+}
